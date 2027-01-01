@@ -146,14 +146,14 @@
         <button type="submit" class="login-btn" data-i18n="login_submit">تسجيل الدخول</button>
       </form>
       <div class="skip-link">
-        <a href="insex.html" data-i18n="login_skip">الدخول كزائر (بدون تسجيل دخول)</a>
+        <a href="menu.html" data-i18n="login_skip">الدخول كزائر (بدون تسجيل دخول)</a>
       </div>
     </div>
   </div>
 
   <script>
-    // Simple built-in admin credentials (for demo only)
-    const ADMIN_CREDENTIALS = { username: 'admin', password: 'admin123' };
+    // Demo-only admin login. No backend, so this is a demo gate, not security.
+    const ADMIN_CREDENTIALS = { username: 'admin', password: '3etra-demo' };
 
     const loginForm = document.getElementById('login-form');
     const errorMessage = document.getElementById('error-message');
@@ -205,7 +205,7 @@
         loginTime: Date.now()
       };
       localStorage.setItem('userSession', JSON.stringify(clientSession));
-      window.location.href = 'insex.html';
+      window.location.href = 'menu.html';
     });
   </script>
 </body>
