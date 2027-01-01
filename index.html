@@ -144,16 +144,17 @@
         <button type="submit" class="login-btn">تسجيل الدخول</button>
       </form>
       <div class="skip-link">
-        <a href="insex.html">الدخول كزائر (بدون تسجيل دخول)</a>
+        <a href="menu.html">الدخول كزائر (بدون تسجيل دخول)</a>
       </div>
     </div>
   </div>
 
   <script>
-    // Default admin credentials (in production, this should be on a server)
+    // Demo-only admin login. There is no backend: this file is public, so this
+    // pair is a demo gate, not security.
     const ADMIN_CREDENTIALS = {
       username: 'admin',
-      password: 'admin123'
+      password: '3etra-demo'
     };
 
     const loginForm = document.getElementById('login-form');
@@ -212,7 +213,7 @@
           // Verify session was saved
           const savedSession = localStorage.getItem('userSession');
           if (savedSession) {
-            window.location.href = 'insex.html';
+            window.location.href = 'menu.html';
           } else {
             showError('خطأ في حفظ الجلسة، حاول مرة أخرى');
           }
@@ -228,7 +229,7 @@
           loginTime: Date.now()
         };
         localStorage.setItem('userSession', JSON.stringify(userSession));
-        window.location.href = 'insex.html';
+        window.location.href = 'menu.html';
       }
     });
   </script>
